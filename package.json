@@ -1,0 +1,11 @@
+{
+  "name": "node-base-template",
+  "version": "1.0.0",
+  "description": "Template base Node com Docker",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "dev",
+  "license": "ISC"
+}
